@@ -15,7 +15,8 @@
 
 /gh-pages/
 /tmp/
-
+*.html
+*.txt
 doc/_AutoDocMainFile.xml
 doc/_Chunks.xml
 doc/_entities.xml

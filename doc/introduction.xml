@@ -1,0 +1,28 @@
+
+<Chapter Label="Introduction">
+    <Heading>Introduction</Heading>
+    <Section>
+        <Heading>Introduction</Heading>
+The GAP 4 package &rig; provides a library of functions for computations
+related to racks. This package can also be used to make basic calculations
+of cohomology of finite racks.
+
+In chapter 2 we give a short summary of parts of the theory of finite racks
+and Nichols algebras. This fixes the notations and definitions that we use.
+In chapter 3 we describe the functions that constitute the package.
+
+To load the package, type:
+
+        <Example>
+gap> LoadPackage("rig");
+-------------------------------------------------------------------
+Loading  rig 1 (A GAP package for racks, quandles and crossed sets)
+by Leandro Vendramin (http://mate.dm.uba.ar/~lvendram).
+Homepage: https://gap-packages.github.io/rig/
+Report issues at https://github.com/gap-packages/rig/issues
+-------------------------------------------------------------------
+true
+        </Example>
+
+</Section>
+</Chapter>
