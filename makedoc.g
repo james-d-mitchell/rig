@@ -11,7 +11,7 @@
 LoadPackage("AutoDoc");
 
 includes := [
-#    "autpgrp.xml",
+    "introduction.xml",
 #    "method.xml",
 #    "underl.xml",
 #    "influen.xml",

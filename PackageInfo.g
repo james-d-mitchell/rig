@@ -6,7 +6,7 @@ Date := "24/05/2014", # dd/mm/yyyy format
 License := "GPL-2.0-or-later",
 
 Persons := [
-  rec( 
+  rec(
     LastName      := "Vendramin",
     FirstNames    := "Leandro",
     IsAuthor      := true,
@@ -20,6 +20,8 @@ Persons := [
     Place         := "Buenos Aires",
     Institution   := "UBA"
   )
+  # TODO add the other author from the manual.tex file, and then delete that
+  # file.
 ],
 
 Status := "deposited",
@@ -37,7 +39,7 @@ ArchiveURL      := Concatenation( ~.SourceRepository.URL,
                                  "/rig-", ~.Version ),
 ArchiveFormats := ".tar.gz",
 
-AbstractHTML := 
+AbstractHTML :=
   "The <span class=\"pkgname\">Example</span> package, as its name suggests, \
    is an example of how to create a <span class=\"pkgname\">GAP</span> \
    package. It has little functionality except for being a package",
